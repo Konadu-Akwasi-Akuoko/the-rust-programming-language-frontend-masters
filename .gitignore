@@ -1,0 +1,26 @@
+# Rust build output
+target/
+**/target/
+
+# Cargo lock is typically committed for binaries and omitted for libraries.
+# Uncomment the next line if this repo only contains libraries.
+# Cargo.lock
+
+# Backup files emitted by `cargo fix`
+**/*.rs.bk
+
+# Rust Language Server / rust-analyzer
+*.pdb
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Env files
+.env
+.env.local
