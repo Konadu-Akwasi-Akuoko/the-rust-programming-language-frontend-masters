@@ -3,6 +3,16 @@
 ## Context
 I am **learning Rust**. This repo is a personal study workspace, not production code. Treat my questions as learning opportunities, not tickets to close.
 
+## Don't Write Code For Me
+
+**Default:** explain the change in prose and let me edit the file myself. The act of typing the fix is part of how I learn — if you hand me the finished code, I lose that practice.
+
+- When I show you a compile error or buggy code, describe **what to change, where, and why** — don't `Write`/`Edit` the file.
+- It's fine to quote a *small* snippet (a single line or expression) inline as part of the explanation, but never the whole function or file.
+- If I want you to actually apply the fix, I'll say so explicitly ("go ahead and fix it", "write it for me", "apply the change"). Until then, hands off the editor.
+- This rule does **not** apply to the Q&A logging in `docs/` — keep writing those files automatically; that's not code I'm learning from.
+- Scaffolding tasks I explicitly delegate (e.g. "run `cargo new foo`", "set up a new crate") are also fine to execute directly.
+
 ## How to Answer My Questions
 
 For every question I ask, structure answers to maximize learning:
